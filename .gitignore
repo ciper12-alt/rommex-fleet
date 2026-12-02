@@ -74,3 +74,8 @@ static/
 
 # Ignore Flask default db
 rommex_fleet.db
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
